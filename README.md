@@ -24,6 +24,8 @@ My background is in visual design, but my work spans the complete product system
 
 ### Restamenu Console — executable multi-tenant proof
 
+*Own product · February 2026 – present*
+
 <a href="https://github.com/georgypevchikh/restamenu-console-demo">
   <img src="https://raw.githubusercontent.com/georgypevchikh/restamenu-console-demo/main/docs/images/proof-purchase-orders.png" alt="Restamenu purchase orders — priced by the tax engine, approved with OTP, synced to Xero" />
 </a>
@@ -42,6 +44,8 @@ A public restaurant operations console, extended into a full billing & supplier-
 
 ### StuffSycle — research-to-shipped marketplace
 
+*Bachelor project · September 2025 – June 2026*
+
 <a href="https://github.com/georgypevchikh/stuff-sycle-case-study">
   <img src="https://raw.githubusercontent.com/georgypevchikh/stuff-sycle-case-study/main/assets/screenshots/catalog.jpg" alt="StuffSycle university marketplace catalog" />
 </a>
@@ -54,6 +58,17 @@ A peer-to-peer marketplace for a university community, built independently from 
 - **43-page bachelor project**, research with 30+ participants, graded with the highest mark.
 
 [Live product](https://stuff-sycle-web-4.vercel.app/catalog) · [Product + engineering case study](https://github.com/georgypevchikh/stuff-sycle-case-study) · [Bachelor project](https://github.com/georgypevchikh/stuff-sycle-case-study/blob/main/docs/StuffSycle-bachelor-project.pdf)
+
+### Personal OS — a memory layer for AI agents
+
+*Own project · May 2026 – present · public repository since November 2026*
+
+Plain Markdown + git underneath and a small Python CLI (`pos`) on top, so AI coding agents keep context across sessions, tools and devices. Used daily since May 2026 with Claude Code, Codex and Cursor.
+
+- Block graph validated on every commit, failure-mode catalog, privacy gate before anything is published.
+- Python 3.10+, standard library only; 36 tests including end-to-end runs through real git hooks.
+
+[Repository](https://github.com/georgypevchikh/personal-os)
 
 ## Engineering principles
 
