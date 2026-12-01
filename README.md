@@ -2,7 +2,7 @@
 
 # Georgy Pevchikh
 
-### Product Engineer | Full-Stack Development · Product Design
+### Full-Stack Engineer
 
 I design products and build them into working systems myself — from research and interface to data models, permissions, integrations, tests and deployment. Visual designer by training, full-stack engineer by practice.
 
@@ -24,7 +24,7 @@ My background is in visual design, but my work spans the complete product system
 
 ### Restamenu Console — executable multi-tenant proof
 
-*Own product · February 2026 – present*
+*Own product · February 2026 – November 2026*
 
 <a href="https://github.com/georgypevchikh/restamenu-console-demo">
   <img src="https://raw.githubusercontent.com/georgypevchikh/restamenu-console-demo/main/docs/images/proof-purchase-orders.png" alt="Restamenu purchase orders — priced by the tax engine, approved with OTP, synced to Xero" />
@@ -96,7 +96,7 @@ This section is generated daily from the GitHub API. New public repositories app
 
 ## Availability
 
-Open to full-time product engineering roles in Vilnius or remote (EU), and to scoped product builds, AI-generated prototype productionization, React/Next.js/Supabase work, workflow automation, architecture and codebase audits, and long-term product engineering partnerships.
+Open to full-time full-stack engineering roles in Vilnius or remote (EU), and to scoped product builds, AI-generated prototype productionization, React/Next.js/Supabase work, workflow automation, architecture and codebase audits, and long-term product engineering partnerships.
 
 <div align="center">
 
