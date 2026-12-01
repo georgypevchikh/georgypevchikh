@@ -22,6 +22,23 @@ My background is in visual design, but my work spans the complete product system
 
 ## Flagship work
 
+### Personal OS — a memory layer for AI agents
+
+*Own project · May 2026 – present · public repository since November 2026*
+
+<a href="https://github.com/georgypevchikh/personal-os">
+  <img src="https://raw.githubusercontent.com/georgypevchikh/personal-os/main/docs/img/vault-graph.png" alt="The real Personal OS vault in Obsidian's graph view, labels hidden" />
+</a>
+
+The system I work inside every day. Every Claude Code session I start, in any project, opens with the same memory: what is true now, what was decided and why, what went wrong last time. It started as a small learning vault and grew one real failure at a time.
+
+- **Plain Markdown + git** underneath, a **Python CLI (`pos`)** on top — standard library only, 36 tests including end-to-end runs through real git hooks, CI on GitHub Actions.
+- **Block graph** of 14 owners and 61 dependency edges, validated on every commit; a **failure-mode catalog** of the AI assistant's own mistakes, each with a prevention rule.
+- **Deterministic health check**, a measured **cold-start token budget**, and a **privacy gate** that kept the private vault out of this public repo.
+- **Empty starter vault** anyone can open in Obsidian — as a zip or a template repository.
+
+[Repository](https://github.com/georgypevchikh/personal-os) · [One-page overview](https://georgypevchikh.github.io/personal-os/) · [Case studies](https://github.com/georgypevchikh/personal-os/blob/main/docs/case-studies.md) · [Starter vault](https://github.com/georgypevchikh/personal-os-starter)
+
 ### Restamenu Console — executable multi-tenant proof
 
 *Own product · February 2026 – November 2026*
@@ -58,17 +75,6 @@ A peer-to-peer marketplace for a university community, built independently from 
 - **43-page bachelor project**, research with 30+ participants, graded with the highest mark.
 
 [Live product](https://stuff-sycle-web-4.vercel.app/catalog) · [Product + engineering case study](https://github.com/georgypevchikh/stuff-sycle-case-study) · [Bachelor project](https://github.com/georgypevchikh/stuff-sycle-case-study/blob/main/docs/StuffSycle-bachelor-project.pdf)
-
-### Personal OS — a memory layer for AI agents
-
-*Own project · May 2026 – present · public repository since November 2026*
-
-Plain Markdown + git underneath and a small Python CLI (`pos`) on top, so AI coding agents keep context across sessions, tools and devices. Used daily since May 2026 with Claude Code, Codex and Cursor.
-
-- Block graph validated on every commit, failure-mode catalog, privacy gate before anything is published.
-- Python 3.10+, standard library only; 36 tests including end-to-end runs through real git hooks.
-
-[Repository](https://github.com/georgypevchikh/personal-os)
 
 ## Engineering principles
 
